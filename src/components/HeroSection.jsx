@@ -17,7 +17,7 @@ export default function HeroSection() {
         <button className="btn btn-primary">Get In Touch</button>
       </div>
       <div className="hero--section--img">
-        <img src="public/images/hero_img.png" alt="Hero Section" />
+        <img src="/images/hero_img.png" alt="Hero Section" />
       </div>
     </section>
   );
